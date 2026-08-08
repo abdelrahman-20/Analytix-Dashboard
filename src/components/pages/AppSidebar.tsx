@@ -181,7 +181,7 @@ const AppSidebar = () => {
               href="https://github.com/abdelrahman-20"
               className="flex items-center gap-1"
             >
-              <img src="/public/Github.png" alt="GitHub" width="15px" />
+              <img src="/github.png" alt="GitHub" width="15px" />
               GitHub
             </a>
             <a
@@ -189,7 +189,7 @@ const AppSidebar = () => {
               href="https://www.linkedin.com/in/abdelrahman-salem-267477261/"
               className="flex items-center gap-1"
             >
-              <img src="/public/linkedin (1).png" alt="LinkedIn" width="15px" />
+              <img src="/linkedin.png" alt="LinkedIn" width="15px" />
               LinkedIn
             </a>
             <a
