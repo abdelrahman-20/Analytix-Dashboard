@@ -6,6 +6,7 @@ import {
   Plus,
   Projector,
   User,
+  Mail,
 } from "lucide-react";
 import {
   Sidebar,
@@ -129,7 +130,7 @@ const AppSidebar = () => {
       <hr />
 
       {/* <SidebarFooter /> */}
-      <SidebarFooter>
+      <SidebarFooter className="space-y-3">
         <DropdownMenu>
           <DropdownMenuTrigger render={<Button variant="outline" />}>
             <span className="truncate group-data-[collapsible=icon]:hidden">
@@ -167,6 +168,40 @@ const AppSidebar = () => {
             </DropdownMenuGroup>
           </DropdownMenuContent>
         </DropdownMenu>
+
+        {/* Developer Contact Info */}
+        <div className="rounded-xl border border-border/80 bg-muted/40 p-1 text-center shadow-sm truncate group-data-[collapsible=icon]:hidden">
+          <p className="my-2 text-sm font-semibold text-foreground">
+            Developed By <br /> Abdelrahman Salem
+          </p>
+
+          <div className="mt-1 text-sm text-blue-500 flex flex-col items-center justify-center gap-2">
+            <a
+              target="_blank"
+              href="https://github.com/abdelrahman-20"
+              className="flex items-center gap-1"
+            >
+              <img src="/public/Github.png" alt="GitHub" width="15px" />
+              GitHub
+            </a>
+            <a
+              target="_blank"
+              href="https://www.linkedin.com/in/abdelrahman-salem-267477261/"
+              className="flex items-center gap-1"
+            >
+              <img src="/public/linkedin (1).png" alt="LinkedIn" width="15px" />
+              LinkedIn
+            </a>
+            <a
+              target="_blank"
+              href="mailto:abdelrahman.salem.1002@gmail.com"
+              className="flex items-center gap-1"
+            >
+              <Mail size="15px" color="white" />
+              Email us
+            </a>
+          </div>
+        </div>
       </SidebarFooter>
     </Sidebar>
   );
